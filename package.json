@@ -1,0 +1,30 @@
+{
+  "name": "wordpress-care-mcp",
+  "version": "0.1.0",
+  "description": "An MCP server that lets an AI assistant check WordPress sites and write client care reports",
+  "type": "module",
+  "bin": {
+    "wordpress-care-mcp": "dist/index.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "types": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "start": "node dist/index.js"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.3",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2"
+  }
+}
